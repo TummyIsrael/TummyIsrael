@@ -19,7 +19,7 @@ I build web and mobile apps, from the screen you tap to the database behind it.
 
   <img src="pinvault.png" alt="PinVault home screen" width="100%">
 
-- **Launchpad**: uses AI to score startup ideas
+- **Launchpad**: uses AI to score startup ideas (design concept below)
 
   <img src="Main@2x.png" alt="Launchpad design concept" width="100%">
 
