@@ -21,6 +21,8 @@ I build web and mobile apps, from the screen you tap to the database behind it.
 
 - **Launchpad**: uses AI to score startup ideas
 
+  <img src="Main@2x.png" alt="Launchpad design concept" width="100%">
+
 ### 🛠️ My stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
